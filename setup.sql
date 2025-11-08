@@ -1,0 +1,38 @@
+CREATE TABLE words (
+    word TEXT NOT NULL UNIQUE
+);
+
+INSERT INTO words (word) VALUES
+    ('banana'),
+    ('uva'),
+    ('capim'),
+    ('maconha'),
+    ('cigarro'),
+    ('matematica'),
+    ('portugues'),
+    ('ingles'),
+    ('celular'),
+    ('papel'),
+    ('fone'),
+    ('teclado'),
+    ('carregador'),
+    ('projeto'),
+    ('abacaxi'),
+    ('computador'),
+    ('livro'),
+    ('cachorro'),
+    ('mesa'),
+    ('caneta'),
+    ('chave'),
+    ('guitarra'),
+    ('floresta'),
+    ('montanha'),
+    ('praia'),
+    ('bicicleta'),
+    ('camisa'),
+    ('relogio'),
+    ('borracha'),
+    ('tomate'),
+    ('ventilador'),
+    ('janela'),
+    ('estrela');

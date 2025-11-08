@@ -1,0 +1,8 @@
+-----------------------------------------------------
+|                                                   |
+|      Hello! Welcome to the hangman game!          |
+|      Press                                        | 
+|      To start new game:   Y or y                  |
+|      To quit game:        Q or q                  |
+|                                                   |
+-----------------------------------------------------
